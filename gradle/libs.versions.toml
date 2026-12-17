@@ -1,7 +1,7 @@
 [versions]
 assertj = "3.27.3"
 archunit = "1.5.1"
-jackson = "2.23.0"
+jackson = "2.23.1"
 javaFormatForPlugins = "0.0.48"
 junit = "5.14.5"
 logback = "1.6.8"
